@@ -1,0 +1,5 @@
+{
+  "name": "FocusMaster: Repetition Tracker",
+  "description": "A sophisticated study dashboard implementing Sam Vidambu's repetition method with automated countdowns, overdue tracking, and review reminders.",
+  "requestFramePermissions": []
+}
